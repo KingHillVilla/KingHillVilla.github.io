@@ -42,7 +42,7 @@ function VideoHero({ askKai }) {
           <h1 style={{
             fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'clamp(38px, 7vw, 82px)',
             lineHeight: 1.04, letterSpacing: '0.015em', margin: 0, textShadow: '0 2px 40px rgba(7,39,63,0.45)',
-          }}>The Quiet Side<br />of Paradise</h1>
+          }}>The Quiet Side<br />of Paradise TEST2</h1>
         </Reveal>
         <Reveal delay={170}>
           <p style={{
