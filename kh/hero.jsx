@@ -25,8 +25,8 @@ function VideoHero({ askKai }) {
     }}>
       {/* Drone footage placeholder, slow cinematic drift over the cliffs */}
       <picture style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}>
-        <source media="(max-width: 900px)" srcSet="assets/photo_hero_villa_mobile.jpg" />
-        <img ref={imgRef} className="kh-kenburns" src="assets/photo_hero_villa.jpg" fetchpriority="high" decoding="async"
+        <source media="(max-width: 900px)" srcSet="assets/photo_hero_villa_mobile_v2.jpg" />
+        <img ref={imgRef} className="kh-kenburns" src="assets/photo_hero_villa_v2.jpg" fetchpriority="high" decoding="async"
           alt="King Hill Villa's infinity pool overlooking the surrounding coastline"
           style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
       </picture>
