@@ -24,9 +24,12 @@ function VideoHero({ askKai }) {
       textAlign: 'center', overflow: 'hidden', color: 'var(--kh-ivory-white)',
     }}>
       {/* Drone footage placeholder, slow cinematic drift over the cliffs */}
-      <img ref={imgRef} className="kh-kenburns" src="assets/photo_cliffs.jpg" srcSet="assets/photo_cliffs_mobile.jpg 900w, assets/photo_cliffs.jpg 1400w" sizes="100vw" fetchpriority="high" decoding="async"
-        alt="Slow aerial drone footage rising over turquoise water and the limestone cliffs of Mudjin Harbor"
-        style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+      <picture style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}>
+        <source media="(max-width: 900px)" srcSet="assets/photo_hero_villa_mobile.jpg" />
+        <img ref={imgRef} className="kh-kenburns" src="assets/photo_hero_villa.jpg" fetchpriority="high" decoding="async"
+          alt="King Hill Villa's infinity pool overlooking the surrounding coastline"
+          style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }} />
+      </picture>
       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(178deg, rgba(7,39,63,0.5) 0%, rgba(7,39,63,0.22) 38%, rgba(7,39,63,0.42) 72%, rgba(7,39,63,0.78) 100%)' }} />
 
       {/* Center content */}
